@@ -1,8 +1,16 @@
-* Yannick due till 22.11.2015 
-* Server send push notification
+* GPS handling as singleton
 
-* ClemensClemens due till 22.11.2015 
-* Client hast ListView of Friends with checkbox
-* Android 6 compatibility
-* Feature: chose own position for future meeting
-* add friends to invite from friend
+* InviteListView
+* alle Teilnehmer, host hervorgehoben
+* status des invites rechts in icon verschieben
+* plus button für InviteFriends
+* diese activity als start screen
+* wenn treffpunkt vorhanden, namen rein
+* Große Buchstabe ist vom Host
+* (Name in status Farbe) oder anders
+
+* invte view
+* farbe + status als teilnehmer status
+* push wenn user noch nicht accepted, drángeln!!
+* Navigate to centroid und navigate to lacation in eins zusammenfassen, je nach dem was aktiv ist, location mit namen erstetzen
+* nochmal time limit überlegen
